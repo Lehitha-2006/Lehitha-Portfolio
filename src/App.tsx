@@ -75,8 +75,8 @@ export default function App() {
   };
 
   const handleDownloadResume = () => {
-    downloadResumeFile(profile);
-  };
+  downloadResumeFile();
+};
 
   return (
     <div
